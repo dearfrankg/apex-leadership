@@ -111,14 +111,13 @@
 
         .hero__title-line {
             display: block;
-            overflow: hidden;
         }
 
         .hero__title-line span {
-            display: block;
+            display: inline-block;
             opacity: 0;
-            transform: translateY(100%);
-            animation: revealUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+            transform: translateY(30px);
+            animation: fadeUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
         }
 
         .hero__title-line:nth-child(1) span { animation-delay: 0.5s; }
